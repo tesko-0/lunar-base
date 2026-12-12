@@ -1,0 +1,505 @@
+{
+  "version": "0.1.0-phase1",
+  "targetCanvas": {
+    "primary": [
+      480,
+      270
+    ],
+    "wide": [
+      640,
+      360
+    ],
+    "pixelated": true
+  },
+  "isoGrid": {
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "tileCanvasHeight": 48,
+    "diamondCenterY": 32
+  },
+  "stackAlignment": {
+    "superHeavyTopOffsetY": -38,
+    "starshipUpperBaseOffsetY": 34,
+    "hlsLegsOffsetFromHlsCenterY": 32,
+    "hlsUpperThrustersOffsetFromHlsCenterY": -3,
+    "raptorPlumeAttachFromBoosterCenterY": 46,
+    "raptorPlumeAttachFromUpperCenterY": 34,
+    "hotStageAttachFromBoosterCenterY": -42
+  },
+  "totalRuntimeBytes": 82552,
+  "preview": "preview_phase1.png",
+  "assets": {
+    "super_heavy_booster": {
+      "file": "super_heavy_booster.png",
+      "sheetWidth": 64,
+      "sheetHeight": 96,
+      "frameWidth": 32,
+      "frameHeight": 96,
+      "frames": 2,
+      "fps": 0,
+      "loop": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "animations": {
+        "launch": [
+          0
+        ],
+        "descent_fins": [
+          1
+        ]
+      },
+      "bytes": 662
+    },
+    "starship_upper": {
+      "file": "starship_upper.png",
+      "sheetWidth": 64,
+      "sheetHeight": 72,
+      "frameWidth": 32,
+      "frameHeight": 72,
+      "frames": 2,
+      "fps": 0,
+      "loop": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "animations": {
+        "ascent": [
+          0
+        ],
+        "flaps_open": [
+          1
+        ]
+      },
+      "bytes": 799
+    },
+    "starship_hls": {
+      "file": "starship_hls.png",
+      "sheetWidth": 72,
+      "sheetHeight": 76,
+      "frameWidth": 36,
+      "frameHeight": 76,
+      "frames": 2,
+      "fps": 0,
+      "loop": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "animations": {
+        "flight": [
+          0
+        ],
+        "landed_bay_open": [
+          1
+        ]
+      },
+      "bytes": 903
+    },
+    "hls_landing_legs": {
+      "file": "hls_landing_legs.png",
+      "sheetWidth": 384,
+      "sheetHeight": 36,
+      "frameWidth": 64,
+      "frameHeight": 36,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.15
+      },
+      "animations": {
+        "stowed": [
+          0
+        ],
+        "deploy": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "touchdown_compress": [
+          4,
+          5
+        ]
+      },
+      "bytes": 1736
+    },
+    "raptor_plume_sealevel": {
+      "file": "raptor_plume_sealevel.png",
+      "sheetWidth": 192,
+      "sheetHeight": 80,
+      "frameWidth": 32,
+      "frameHeight": 80,
+      "frames": 6,
+      "fps": 18,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "animations": {
+        "burn": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "bytes": 7387
+    },
+    "raptor_plume_vacuum": {
+      "file": "raptor_plume_vacuum.png",
+      "sheetWidth": 288,
+      "sheetHeight": 80,
+      "frameWidth": 48,
+      "frameHeight": 80,
+      "frames": 6,
+      "fps": 14,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.0
+      },
+      "animations": {
+        "burn": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "bytes": 7941
+    },
+    "cryo_vent_steam": {
+      "file": "cryo_vent_steam.png",
+      "sheetWidth": 384,
+      "sheetHeight": 48,
+      "frameWidth": 64,
+      "frameHeight": 48,
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "anchor": {
+        "x": 0.1,
+        "y": 0.42
+      },
+      "animations": {
+        "vent": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "bytes": 3254
+    },
+    "deluge_steam": {
+      "file": "deluge_steam.png",
+      "sheetWidth": 768,
+      "sheetHeight": 48,
+      "frameWidth": 128,
+      "frameHeight": 48,
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.85
+      },
+      "animations": {
+        "billow": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "bytes": 20865
+    },
+    "hot_stage_exhaust": {
+      "file": "hot_stage_exhaust.png",
+      "sheetWidth": 480,
+      "sheetHeight": 32,
+      "frameWidth": 80,
+      "frameHeight": 32,
+      "frames": 6,
+      "fps": 18,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "animations": {
+        "hot_stage": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "bytes": 3824
+    },
+    "hls_upper_thrusters": {
+      "file": "hls_upper_thrusters.png",
+      "sheetWidth": 432,
+      "sheetHeight": 48,
+      "frameWidth": 72,
+      "frameHeight": 48,
+      "frames": 6,
+      "fps": 16,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.12
+      },
+      "animations": {
+        "fire": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "bytes": 7880
+    },
+    "regolith_dust_cone": {
+      "file": "regolith_dust_cone.png",
+      "sheetWidth": 768,
+      "sheetHeight": 40,
+      "frameWidth": 128,
+      "frameHeight": 40,
+      "frames": 6,
+      "fps": 14,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.88
+      },
+      "animations": {
+        "blast": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "bytes": 16585
+    },
+    "starbase_tower": {
+      "file": "starbase_tower.png",
+      "sheetWidth": 96,
+      "sheetHeight": 144,
+      "frameWidth": 48,
+      "frameHeight": 144,
+      "frames": 2,
+      "fps": 0,
+      "loop": false,
+      "anchor": {
+        "x": 0.25,
+        "y": 1.0
+      },
+      "animations": {
+        "clamped": [
+          0
+        ],
+        "open": [
+          1
+        ]
+      },
+      "bytes": 1291
+    },
+    "shackleton_tiles_iso": {
+      "file": "shackleton_tiles_iso.png",
+      "sheetWidth": 512,
+      "sheetHeight": 48,
+      "frameWidth": 64,
+      "frameHeight": 48,
+      "frames": 8,
+      "fps": 0,
+      "loop": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.667
+      },
+      "animations": {
+        "regolith_flat_a": [
+          0
+        ],
+        "regolith_flat_b": [
+          1
+        ],
+        "regolith_ridge": [
+          2
+        ],
+        "crater_small": [
+          3
+        ],
+        "boulder_hazard": [
+          4
+        ],
+        "sintered_pad": [
+          5
+        ],
+        "psr_shadow": [
+          6
+        ],
+        "power_conduit": [
+          7
+        ]
+      },
+      "bytes": 4299
+    },
+    "hab_core_iso": {
+      "file": "hab_core_iso.png",
+      "sheetWidth": 256,
+      "sheetHeight": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.78
+      },
+      "animations": {
+        "idle": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "bytes": 1289
+    },
+    "solar_array_iso": {
+      "file": "solar_array_iso.png",
+      "sheetWidth": 256,
+      "sheetHeight": 64,
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.8
+      },
+      "animations": {
+        "track": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "bytes": 2023
+    },
+    "battery_iso": {
+      "file": "battery_iso.png",
+      "sheetWidth": 256,
+      "sheetHeight": 48,
+      "frameWidth": 64,
+      "frameHeight": 48,
+      "frames": 4,
+      "fps": 3,
+      "loop": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "animations": {
+        "charge": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "bytes": 790
+    },
+    "shadows_iso": {
+      "file": "shadows_iso.png",
+      "sheetWidth": 768,
+      "sheetHeight": 48,
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "frames": 8,
+      "fps": 0,
+      "loop": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.667
+      },
+      "animations": {
+        "hab_long_east": [
+          0
+        ],
+        "hab_mid_east": [
+          1
+        ],
+        "hab_mid_west": [
+          2
+        ],
+        "hab_long_west": [
+          3
+        ],
+        "solar_east": [
+          4
+        ],
+        "solar_west": [
+          5
+        ],
+        "battery_east": [
+          6
+        ],
+        "battery_west": [
+          7
+        ]
+      },
+      "bytes": 775
+    },
+    "hls_shadow_iso": {
+      "file": "hls_shadow_iso.png",
+      "sheetWidth": 192,
+      "sheetHeight": 48,
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "frames": 2,
+      "fps": 0,
+      "loop": false,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.667
+      },
+      "animations": {
+        "east": [
+          0
+        ],
+        "west": [
+          1
+        ]
+      },
+      "bytes": 249
+    }
+  }
+}
